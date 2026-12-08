@@ -3,15 +3,15 @@
 	"id": "autorun",
 	"name": "Auto-Run",
 	"version": "${mod_version}",
-	"description": "Hands-free walking and sprinting. Fork with a LeivurUI settings screen and double-tap activation.\n\nReport issues to: https://github.com/LeivurGargiulo/Autorun/issues",
+	"description": "Hands-free walking and sprinting. Fork with a LeivurUI settings screen and double-tap activation.\n\nReport issues to: https://github.com/lumenmcsmp/Autorun/issues",
 	"environment": "client",
 	"license": "CC0-1.0",
 	"icon": "assets/autorun/icon.png",
-	"authors": ["Emonadeo", "LeivurGargiulo"],
+	"authors": ["Emonadeo", "LumenMC"],
 	"contact": {
-		"homepage": "https://github.com/LeivurGargiulo/Autorun",
-		"sources": "https://github.com/LeivurGargiulo/Autorun",
-		"issues": "https://github.com/LeivurGargiulo/Autorun/issues"
+		"homepage": "https://github.com/lumenmcsmp/Autorun",
+		"sources": "https://github.com/lumenmcsmp/Autorun",
+		"issues": "https://github.com/lumenmcsmp/Autorun/issues"
 	},
 	"entrypoints": {
 		"client": ["com.emonadeo.autorun.AutoRunMod"],

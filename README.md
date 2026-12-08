@@ -6,16 +6,16 @@
 
 Hands-free walking and sprinting in Minecraft
 
-> Fork of [Emonadeo/autorun](https://github.com/Emonadeo/autorun) (CC0). Adds a settings screen built on [LeivurUI](https://github.com/LeivurGargiulo/LeivurUI) (replaces Cloth Config) and **double-tap activation** with a configurable key and tap window.
+> Fork of [Emonadeo/autorun](https://github.com/Emonadeo/autorun) (CC0). Adds a settings screen built on [LeivurUI](https://github.com/lumenmcsmp/LeivurUI) (replaces Cloth Config) and **double-tap activation** with a configurable key and tap window.
 
 ## Installation
 
-Download the jar from the [releases](https://github.com/LeivurGargiulo/Autorun/releases) or build it yourself. See <https://docs.fabricmc.net/players/installing-mods> on how to install mods.
+Download the jar from the [releases](https://github.com/lumenmcsmp/Autorun/releases) or build it yourself. See <https://docs.fabricmc.net/players/installing-mods> on how to install mods.
 
 ### Dependencies
 
 - [Fabric API](https://modrinth.com/mod/fabric-api) is **required**
-- [LeivurUI](https://github.com/LeivurGargiulo/LeivurUI) 0.2.0 or newer is **required** (settings screen)
+- [LeivurUI](https://github.com/lumenmcsmp/LeivurUI) 0.2.0 or newer is **required** (settings screen)
 - [Mod Menu](https://modrinth.com/mod/modmenu) is **optional**: it adds the settings button
 
 To build from source, put `leivurui-<version>+26.3.jar` (built from the LeivurUI repo) in `libs/`.
