@@ -1,3 +1,6 @@
+## 2.3.1 (fork)
+- Keybinds are now unbound by default; assign them in Controls
+
 ## 2.3.0 (fork)
 - Renamed from Autorun to LumenAutorun. Mod id `autorun` -> `lumenautorun`, package `dev.lumenmc.autorun`, jar `lumenautorun-<version>+26.3.jar`. Original author attribution and CC0 license unchanged.
 - Config file `autorun.properties` -> `lumenautorun.properties`: copied once on first start, the old file is left untouched

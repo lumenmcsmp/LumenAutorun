@@ -62,7 +62,7 @@ public class LumenAutorunMod implements ClientModInitializer {
 		toggleAutoRunKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
 				"key.autorun.toggle",
 				InputConstants.Type.KEYBOARD,
-				InputConstants.KEY_V, // Default to 'v'
+				InputConstants.UNKNOWN.getValue(), // unbound by default; assigned in Controls
 				KeyMapping.Category.MOVEMENT));
 
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
