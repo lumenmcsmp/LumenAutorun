@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Deaktivace automatického běhu",
+  "commands.lumenautorun.enable": "Aktivace automatického běhu",
+  "config.lumenautorun.alwaysSprint": "Vždy sprint",
+  "config.lumenautorun.alwaysSprint.description": "Vždy sprintovat, když je auto-běh aktivní",
+  "config.lumenautorun.autoJump.description": "Povolit auto-skok, když je auto-běh aktivní",
+  "config.lumenautorun.general": "Obecné",
+  "config.lumenautorun.persistAutoRun": "Zachovat auto-běh",
+  "config.lumenautorun.persistAutoRun.description": "Zachovejte auto-běh při změně dimenzí, serverů a zmrtvýchvstání",
+  "config.lumenautorun.showMessage": "Zobrazit zprávu",
+  "config.lumenautorun.showMessage.description": "Zobrazit zprávu, když je auto-běh přepnut",
+  "key.lumenautorun.toggle": "Přepnout auto-běh",
+  "title.lumenautorun.config": "Auto-běh"
+}

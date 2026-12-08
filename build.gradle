@@ -3,7 +3,7 @@ plugins {
 	id "maven-publish"
 }
 
-version = "mc${project.minecraft_version}-v${project.mod_version}"
+version = "${project.mod_version}+${project.minecraft_version}"
 group = project.maven_group
 
 base {
@@ -27,9 +27,9 @@ dependencies {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 
-	// LeivurUI: shared GUI library. Release jar in libs/, not committed; see README.
-	compileOnly files("libs/leivurui-${project.leivurui_version}+${project.minecraft_version}.jar")
-	localRuntime files("libs/leivurui-${project.leivurui_version}+${project.minecraft_version}.jar")
+	// LumenUI: shared GUI library. Release jar in libs/, not committed; see README.
+	compileOnly files("libs/lumenui-${project.lumenui_version}+${project.minecraft_version}.jar")
+	localRuntime files("libs/lumenui-${project.lumenui_version}+${project.minecraft_version}.jar")
 
 	testImplementation platform("org.junit:junit-bom:5.11.4")
 	testImplementation "org.junit.jupiter:junit-jupiter"

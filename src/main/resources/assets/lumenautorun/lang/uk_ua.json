@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Деактивація автозапуску",
+  "commands.lumenautorun.enable": "Активація автозапуску",
+  "config.lumenautorun.alwaysSprint": "Завжди спринт",
+  "config.lumenautorun.alwaysSprint.description": "Завжди спринтити при активному авто-бігу",
+  "config.lumenautorun.autoJump.description": "Включити авто-стрибок при активному авто-бігу",
+  "config.lumenautorun.general": "Основне",
+  "config.lumenautorun.persistAutoRun": "Зберігати авто-біг",
+  "config.lumenautorun.persistAutoRun.description": "Зберігати авто-біг при зміні вимірів, серверів та відродження",
+  "config.lumenautorun.showMessage": "Показувати повідомлення",
+  "config.lumenautorun.showMessage.description": "Показувати повідомлення при перемиканні авто-бігу",
+  "key.lumenautorun.toggle": "Перемикати авто-біг",
+  "title.lumenautorun.config": "Авто-біг"
+}

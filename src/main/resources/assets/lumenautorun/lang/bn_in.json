@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "অটো-রান নিষ্ক্রিয় করা হচ্ছে",
+  "commands.lumenautorun.enable": "অটো-রান সক্রিয় করা হচ্ছে",
+  "config.lumenautorun.alwaysSprint": "সর্বদা দৌড়ান",
+  "config.lumenautorun.alwaysSprint.description": "অটো-রান সক্রিয় থাকাকালীন সর্বদা দৌড়ান",
+  "config.lumenautorun.autoJump.description": "অটো-রান সক্রিয় থাকাকালীন অটো-জাম্প সক্ষম করুন",
+  "config.lumenautorun.general": "সাধারণ",
+  "config.lumenautorun.persistAutoRun": "অটো-রান অব্যাহত রাখুন",
+  "config.lumenautorun.persistAutoRun.description": "মাত্রা, সার্ভার এবং পুনরুজ্জীবনের মধ্যে অটো-রান সক্রিয় রাখুন",
+  "config.lumenautorun.showMessage": "বার্তা দেখান",
+  "config.lumenautorun.showMessage.description": "অটো-রান টগল করার সময় বার্তা দেখান",
+  "key.lumenautorun.toggle": "অটো-রান টগল করুন",
+  "title.lumenautorun.config": "অটো-রান"
+}

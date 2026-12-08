@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Menyahaktifkan Larian automatik",
+  "commands.lumenautorun.enable": "Mengaktifkan Larian automatik",
+  "config.lumenautorun.alwaysSprint": "Sentiasa berlari cepat",
+  "config.lumenautorun.alwaysSprint.description": "Sentiasa berlari cepat apabila Larian Automatik aktif",
+  "config.lumenautorun.autoJump.description": "Dayakan Lompatan Automatik apabila Larian Automatik aktif",
+  "config.lumenautorun.general": "Umum",
+  "config.lumenautorun.persistAutoRun": "Kekalkan Larian Automatik",
+  "config.lumenautorun.persistAutoRun.description": "Kekalkan status Larian Automatik apabila menukar dimensi, pelayan, dan penghidupan semula",
+  "config.lumenautorun.showMessage": "Paparkan mesej",
+  "config.lumenautorun.showMessage.description": "Paparkan mesej apabila menukar Larian Automatik",
+  "key.lumenautorun.toggle": "Togol Larian Automatik",
+  "title.lumenautorun.config": "Larian Automatik"
+}

@@ -1,12 +1,12 @@
 {
 	"schemaVersion": 1,
-	"id": "autorun",
-	"name": "Auto-Run",
+	"id": "lumenautorun",
+	"name": "LumenAutorun",
 	"version": "${mod_version}",
-	"description": "Hands-free walking and sprinting. Fork with a LeivurUI settings screen and double-tap activation.\n\nReport issues to: https://github.com/lumenmcsmp/Autorun/issues",
+	"description": "Hands-free walking and sprinting. Fork with a LumenUI settings screen and double-tap activation.\n\nReport issues to: https://github.com/lumenmcsmp/Autorun/issues",
 	"environment": "client",
 	"license": "CC0-1.0",
-	"icon": "assets/autorun/icon.png",
+	"icon": "assets/lumenautorun/icon.png",
 	"authors": ["Emonadeo", "LumenMC"],
 	"contact": {
 		"homepage": "https://github.com/lumenmcsmp/Autorun",
@@ -14,13 +14,13 @@
 		"issues": "https://github.com/lumenmcsmp/Autorun/issues"
 	},
 	"entrypoints": {
-		"client": ["com.emonadeo.autorun.AutoRunMod"],
-		"modmenu": ["com.emonadeo.autorun.AutoRunModMenu"]
+		"client": ["dev.lumenmc.autorun.LumenAutorunMod"],
+		"modmenu": ["dev.lumenmc.autorun.LumenAutorunModMenu"]
 	},
-	"mixins": ["autorun.mixins.json"],
+	"mixins": ["lumenautorun.mixins.json"],
 	"depends": {
 		"fabric-api": "*",
-		"leivurui": ">=0.2.0",
+		"lumenui": ">=0.3.0",
 		"fabricloader": ">=0.18.4",
 		"minecraft": ">=26.3"
 	},

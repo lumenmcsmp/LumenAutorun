@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Desactivando la ejecución automática",
+  "commands.lumenautorun.enable": "Activando la ejecución automática",
+  "config.lumenautorun.alwaysSprint": "Siempre correr",
+  "config.lumenautorun.alwaysSprint.description": "Siempre correr mientras la ejecución automática esté activa",
+  "config.lumenautorun.autoJump.description": "Habilitar salto automático mientras la ejecución automática esté activa",
+  "config.lumenautorun.general": "General",
+  "config.lumenautorun.persistAutoRun": "Conservar la ejecución automática",
+  "config.lumenautorun.persistAutoRun.description": "Mantener la ejecución automática activada entre dimensiones, servidores y reapariciones",
+  "config.lumenautorun.showMessage": "Mostrar mensaje",
+  "config.lumenautorun.showMessage.description": "Mostrar un mensaje cuando se activa/desactiva la ejecución automática",
+  "key.lumenautorun.toggle": "Cambiar la ejecución automática",
+  "title.lumenautorun.config": "Auto-Run"
+}

@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Deaktywowanie automatycznego biegu",
+  "commands.lumenautorun.enable": "Aktywowanie automatycznego biegu",
+  "config.lumenautorun.alwaysSprint": "Zawsze biegaj",
+  "config.lumenautorun.alwaysSprint.description": "Zawsze biegaj, gdy auto-bieg jest aktywny",
+  "config.lumenautorun.autoJump.description": "Włącz auto-skok, gdy auto-bieg jest aktywny",
+  "config.lumenautorun.general": "Ogólne",
+  "config.lumenautorun.persistAutoRun": "Zachowaj auto-bieg",
+  "config.lumenautorun.persistAutoRun.description": "Zachowaj auto-bieg podczas zmiany wymiarów, serwerów i odrodzenia",
+  "config.lumenautorun.showMessage": "Pokaż wiadomość",
+  "config.lumenautorun.showMessage.description": "Pokaż wiadomość, gdy auto-bieg jest przełączany",
+  "key.lumenautorun.toggle": "Przełącz auto-bieg",
+  "title.lumenautorun.config": "Auto-bieg"
+}

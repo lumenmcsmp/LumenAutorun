@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Απενεργοποίηση Αυτόματη τρέξη",
+  "commands.lumenautorun.enable": "Ενεργοποίηση Αυτόματη τρέξη",
+  "config.lumenautorun.alwaysSprint": "Πάντα Τρέξιμο",
+  "config.lumenautorun.alwaysSprint.description": "Τρέξε πάντα ενώ το Αυτόματο-Τρέξιμο είναι ενεργό",
+  "config.lumenautorun.autoJump.description": "Ενεργοποίησε το Αυτόματο-Άλμα ενώ το Αυτόματο-Τρέξιμο είναι ενεργό",
+  "config.lumenautorun.general": "Γενικά",
+  "config.lumenautorun.persistAutoRun": "Διατήρηση Αυτόματου-Τρέξιματος",
+  "config.lumenautorun.persistAutoRun.description": "Κράτησε το Αυτόματο-Τρέξιμο ενεργοποιημένο σε όλες τις διαστάσεις, servers και αναγέννηση",
+  "config.lumenautorun.showMessage": "Δείξε μήνυμα",
+  "config.lumenautorun.showMessage.description": "Δείξε μήνυμα όταν το Αυτόματο-Τρέξιμο ενεργοποιείται",
+  "key.lumenautorun.toggle": "Εναλλαγή Αυτόματου-Τρέξιματος",
+  "title.lumenautorun.config": "Αυτόματο-Τρέξιμο"
+}

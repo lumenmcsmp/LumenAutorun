@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Désactivation de la course automatique",
+  "commands.lumenautorun.enable": "Activation de la course automatique",
+  "config.lumenautorun.alwaysSprint": "Toujours sprinter",
+  "config.lumenautorun.alwaysSprint.description": "Toujours sprinter pendant que la course automatique est active",
+  "config.lumenautorun.autoJump.description": "Activer le saut automatique pendant que la course automatique est active",
+  "config.lumenautorun.general": "Général",
+  "config.lumenautorun.persistAutoRun": "Conserver la course automatique",
+  "config.lumenautorun.persistAutoRun.description": "Garder la course automatique activée entre les dimensions, les serveurs et les réapparitions",
+  "config.lumenautorun.showMessage": "Afficher un message",
+  "config.lumenautorun.showMessage.description": "Afficher un message lors du basculement de la course automatique",
+  "key.lumenautorun.toggle": "Basculer la course automatique",
+  "title.lumenautorun.config": "Auto-Run"
+}

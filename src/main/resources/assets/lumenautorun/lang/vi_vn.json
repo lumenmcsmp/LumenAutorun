@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Đang hủy kích hoạt Chạy tự động",
+  "commands.lumenautorun.enable": "Đang kích hoạt Chạy tự động",
+  "config.lumenautorun.alwaysSprint": "Luôn chạy nước rút",
+  "config.lumenautorun.alwaysSprint.description": "Luôn chạy nước rút khi Chạy tự động hoạt động",
+  "config.lumenautorun.autoJump.description": "Bật Nhảy tự động khi Chạy tự động hoạt động",
+  "config.lumenautorun.general": "Cài đặt chung",
+  "config.lumenautorun.persistAutoRun": "Giữ Chạy tự động",
+  "config.lumenautorun.persistAutoRun.description": "Giữ trạng thái Chạy tự động khi chuyển chiều, máy chủ và hồi sinh",
+  "config.lumenautorun.showMessage": "Hiển thị tin nhắn",
+  "config.lumenautorun.showMessage.description": "Hiển thị tin nhắn khi bật/tắt Chạy tự động",
+  "key.lumenautorun.toggle": "Bật/Tắt Chạy tự động",
+  "title.lumenautorun.config": "Chạy tự động"
+}

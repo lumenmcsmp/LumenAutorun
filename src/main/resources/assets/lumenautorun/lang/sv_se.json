@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Deaktiverar Automatisk löpning",
+  "commands.lumenautorun.enable": "Aktiverar Automatisk löpning",
+  "config.lumenautorun.alwaysSprint": "Alltid sprint",
+  "config.lumenautorun.alwaysSprint.description": "Sprintar alltid när Automatisk löpning är aktivt",
+  "config.lumenautorun.autoJump.description": "Aktivera Automatisk hoppning när Automatisk löpning är aktivt",
+  "config.lumenautorun.general": "Allmänt",
+  "config.lumenautorun.persistAutoRun": "Behåll Automatisk löpning",
+  "config.lumenautorun.persistAutoRun.description": "Behåll Automatisk löpning aktivt mellan dimensioner, servrar och respawns",
+  "config.lumenautorun.showMessage": "Visa meddelande",
+  "config.lumenautorun.showMessage.description": "Visa ett meddelande när Automatisk löpning växlas",
+  "key.lumenautorun.toggle": "Växla Automatisk löpning",
+  "title.lumenautorun.config": "Auto-Run"
+}

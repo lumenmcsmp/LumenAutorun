@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "ऑटो-रन निष्क्रिय किया जा रहा है",
+  "commands.lumenautorun.enable": "ऑटो-रन सक्रिय किया जा रहा है",
+  "config.lumenautorun.alwaysSprint": "हमेशा दौड़ें",
+  "config.lumenautorun.alwaysSprint.description": "ऑटो-रन सक्रिय होने पर हमेशा दौड़ें",
+  "config.lumenautorun.autoJump.description": "ऑटो-रन सक्रिय होने पर ऑटो-जम्प सक्षम करें",
+  "config.lumenautorun.general": "सामान्य",
+  "config.lumenautorun.persistAutoRun": "ऑटो-रन को जारी रखें",
+  "config.lumenautorun.persistAutoRun.description": "आयामों, सर्वर और पुनः जन्म के बीच ऑटो-रन को सक्रिय रखें",
+  "config.lumenautorun.showMessage": "संदेश दिखाएं",
+  "config.lumenautorun.showMessage.description": "ऑटो-रन को टॉगल करने पर संदेश दिखाएं",
+  "key.lumenautorun.toggle": "ऑटो-रन को टॉगल करें",
+  "title.lumenautorun.config": "ऑटो-रन"
+}

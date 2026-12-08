@@ -1,3 +1,9 @@
+## 2.3.0 (fork)
+- Renamed from Autorun to LumenAutorun. Mod id `autorun` -> `lumenautorun`, package `dev.lumenmc.autorun`, jar `lumenautorun-<version>+26.3.jar`. Original author attribution and CC0 license unchanged.
+- Config file `autorun.properties` -> `lumenautorun.properties`: copied once on first start, the old file is left untouched
+- Lang keys and the keybinding id are now `lumenautorun.*`: the old key binding is NOT carried over, set the key again in Controls
+- Now requires LumenUI 0.3.0+ (LeivurUI was renamed)
+
 ## 2.2.0 (fork)
 - Settings screen moved from Cloth Config to LeivurUI (requires LeivurUI 0.2.0+)
 - Double-tap activation (on by default), configurable tap window; one tap stops Auto-Run

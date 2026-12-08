@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Automatisch rennen wordt gedeactiveerd",
+  "commands.lumenautorun.enable": "Automatisch rennen wordt geactiveerd",
+  "config.lumenautorun.alwaysSprint": "Altijd sprinten",
+  "config.lumenautorun.alwaysSprint.description": "Altijd sprinten terwijl Automatisch rennen actief is",
+  "config.lumenautorun.autoJump.description": "Schakel Automatisch springen in terwijl Automatisch rennen actief is",
+  "config.lumenautorun.general": "Algemeen",
+  "config.lumenautorun.persistAutoRun": "Automatisch rennen behouden",
+  "config.lumenautorun.persistAutoRun.description": "Houd Automatisch rennen ingeschakeld over dimensies, servers en herspawns",
+  "config.lumenautorun.showMessage": "Bericht weergeven",
+  "config.lumenautorun.showMessage.description": "Toon een bericht wanneer Automatisch rennen wordt gewijzigd",
+  "key.lumenautorun.toggle": "Automatisch rennen omschakelen",
+  "title.lumenautorun.config": "Auto-Run"
+}

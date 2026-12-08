@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "กำลังปิดใช้งาน วิ่งอัตโนมัติ",
+  "commands.lumenautorun.enable": "กำลังเปิดใช้งาน วิ่งอัตโนมัติ",
+  "config.lumenautorun.alwaysSprint": "วิ่งแบบเร่งด้วยการวิ่งเข้า",
+  "config.lumenautorun.alwaysSprint.description": "วิ่งแบบเร่งด้วยการวิ่งเข้าเมื่อวิ่งโดยอัตโนมัติทำงาน",
+  "config.lumenautorun.autoJump.description": "เปิดใช้การกระโดดโดยอัตโนมัติเมื่อวิ่งโดยอัตโนมัติทำงาน",
+  "config.lumenautorun.general": "ทั่วไป",
+  "config.lumenautorun.persistAutoRun": "รักษาการวิ่งโดยอัตโนมัติ",
+  "config.lumenautorun.persistAutoRun.description": "รักษาสถานะการวิ่งโดยอัตโนมัติในเมื่อเปลี่ยนมิติ เซิร์ฟเวอร์ และการฟื้นตัว",
+  "config.lumenautorun.showMessage": "แสดงข้อความ",
+  "config.lumenautorun.showMessage.description": "แสดงข้อความเมื่อสลับการวิ่งโดยอัตโนมัติ",
+  "key.lumenautorun.toggle": "สลับการวิ่งโดยอัตโนมัติ",
+  "title.lumenautorun.config": "วิ่งโดยอัตโนมัติ"
+}

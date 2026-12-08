@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "מכבה ריצה אוטומטית",
+  "commands.lumenautorun.enable": "מפעיל ריצה אוטומטית",
+  "config.lumenautorun.alwaysSprint": "רוץ תמיד",
+  "config.lumenautorun.alwaysSprint.description": "רוץ תמיד בזמן שהריצה האוטומטית פעילה",
+  "config.lumenautorun.autoJump.description": "הפעל קפיצה אוטומטית בזמן שהריצה האוטומטית פעילה",
+  "config.lumenautorun.general": "כללי",
+  "config.lumenautorun.persistAutoRun": "שמור על ריצה אוטומטית",
+  "config.lumenautorun.persistAutoRun.description": "שמור על הריצה האוטומטית פעילה בממדים, שרתים והתחייה שונים",
+  "config.lumenautorun.showMessage": "הצג הודעה",
+  "config.lumenautorun.showMessage.description": "הצג הודעה בעת הפעלת הריצה האוטומטית",
+  "key.lumenautorun.toggle": "הפוך ריצה אוטומטית",
+  "title.lumenautorun.config": "ריצה אוטומטית"
+}

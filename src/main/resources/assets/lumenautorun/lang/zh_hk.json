@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "正在禁用自動運行",
+  "commands.lumenautorun.enable": "正在啟用自動運行",
+  "config.lumenautorun.alwaysSprint": "持續衝刺",
+  "config.lumenautorun.alwaysSprint.description": "自動跑步啟動時始終衝刺",
+  "config.lumenautorun.autoJump.description": "自動跑步啟動時啟用自動跳躍",
+  "config.lumenautorun.general": "一般設定",
+  "config.lumenautorun.persistAutoRun": "保持自動跑步",
+  "config.lumenautorun.persistAutoRun.description": "在切換維度、伺服器和重生後保持自動跑步狀態",
+  "config.lumenautorun.showMessage": "顯示訊息",
+  "config.lumenautorun.showMessage.description": "自動跑步切換時顯示訊息",
+  "key.lumenautorun.toggle": "切換自動跑步",
+  "title.lumenautorun.config": "自動跑步"
+}

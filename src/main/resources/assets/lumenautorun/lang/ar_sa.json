@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "تعطيل التشغيل التلقائي",
+  "commands.lumenautorun.enable": "تفعيل التشغيل التلقائي",
+  "config.lumenautorun.alwaysSprint": "الركض دائماً",
+  "config.lumenautorun.alwaysSprint.description": "الركض دائماً بينما يكون التشغيل التلقائي نشطاً",
+  "config.lumenautorun.autoJump.description": "تفعيل القفز التلقائي بينما يكون التشغيل التلقائي نشطاً",
+  "config.lumenautorun.general": "عام",
+  "config.lumenautorun.persistAutoRun": "استمرار التشغيل التلقائي",
+  "config.lumenautorun.persistAutoRun.description": "الحفاظ على تبديل التشغيل التلقائي عبر الأبعاد والخوادم وإعادة الظهور",
+  "config.lumenautorun.showMessage": "إظهار رسالة",
+  "config.lumenautorun.showMessage.description": "إظهار رسالة عند تبديل التشغيل التلقائي",
+  "key.lumenautorun.toggle": "تبديل التشغيل التلقائي",
+  "title.lumenautorun.config": "التشغيل التلقائي"
+}

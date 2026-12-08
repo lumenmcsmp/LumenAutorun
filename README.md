@@ -1,3 +1,7 @@
+# LumenAutorun
+
+> Renamed from Autorun (mod id `autorun` -> `lumenautorun`, jar `lumenautorun-<version>+26.3.jar`). Config migrates automatically (see CHANGELOG).
+
 # Auto-Run
 
 [![Modrinth](https://img.shields.io/modrinth/dt/2i7tg1Wv?logo=modrinth&label=Modrinth)](https://modrinth.com/mod/autorun)
@@ -6,7 +10,7 @@
 
 Hands-free walking and sprinting in Minecraft
 
-> Fork of [Emonadeo/autorun](https://github.com/Emonadeo/autorun) (CC0). Adds a settings screen built on [LeivurUI](https://github.com/lumenmcsmp/LeivurUI) (replaces Cloth Config) and **double-tap activation** with a configurable key and tap window.
+> Fork of [Emonadeo/autorun](https://github.com/Emonadeo/autorun) (CC0). Adds a settings screen built on [LumenUI](https://github.com/lumenmcsmp/LumenUI) (replaces Cloth Config) and **double-tap activation** with a configurable key and tap window.
 
 ## Installation
 
@@ -15,10 +19,10 @@ Download the jar from the [releases](https://github.com/lumenmcsmp/Autorun/relea
 ### Dependencies
 
 - [Fabric API](https://modrinth.com/mod/fabric-api) is **required**
-- [LeivurUI](https://github.com/lumenmcsmp/LeivurUI) 0.2.0 or newer is **required** (settings screen)
+- [LumenUI](https://github.com/lumenmcsmp/LumenUI) 0.3.0 or newer is **required** (settings screen)
 - [Mod Menu](https://modrinth.com/mod/modmenu) is **optional**: it adds the settings button
 
-To build from source, put `leivurui-<version>+26.3.jar` (built from the LeivurUI repo) in `libs/`.
+To build from source, put `lumenui-<version>+26.3.jar` (built from the LumenUI repo) in `libs/`.
 
 ### Cross-version support
 

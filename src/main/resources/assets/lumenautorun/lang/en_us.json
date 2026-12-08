@@ -1,0 +1,19 @@
+{
+  "commands.lumenautorun.disable": "Deactivating Auto-Run",
+  "commands.lumenautorun.enable": "Activating Auto-Run",
+  "config.lumenautorun.alwaysSprint": "Always sprint",
+  "config.lumenautorun.alwaysSprint.description": "Always sprint while Auto-Run is active",
+  "config.lumenautorun.autoJump.description": "Enable Auto-Jump while Auto-Run is active",
+  "config.lumenautorun.doubleTap": "Double tap to activate",
+  "config.lumenautorun.doubleTap.description": "Tap the key twice quickly to start Auto-Run. A single tap only stops it. Off: one press toggles it.",
+  "config.lumenautorun.doubleTapMs": "Double tap window",
+  "config.lumenautorun.doubleTapMs.description": "Max milliseconds between the two taps",
+  "config.lumenautorun.general": "General",
+  "config.lumenautorun.key.description": "Same binding as in Controls. Pick the key here or there.",
+  "config.lumenautorun.persistAutoRun": "Persist Auto-Run",
+  "config.lumenautorun.persistAutoRun.description": "Keep Auto-Run toggled across dimensions, servers, and respawns",
+  "config.lumenautorun.showMessage": "Show message",
+  "config.lumenautorun.showMessage.description": "Show a message when Auto-Run is toggled",
+  "key.lumenautorun.toggle": "Toggle Auto-Run",
+  "title.lumenautorun.config": "Auto-Run"
+}

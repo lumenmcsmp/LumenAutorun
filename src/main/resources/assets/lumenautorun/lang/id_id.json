@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "Menonaktifkan Lari otomatis",
+  "commands.lumenautorun.enable": "Mengaktifkan Lari otomatis",
+  "config.lumenautorun.alwaysSprint": "Selalu berlari cepat",
+  "config.lumenautorun.alwaysSprint.description": "Selalu berlari cepat saat Berjalan Otomatis aktif",
+  "config.lumenautorun.autoJump.description": "Aktifkan Lompat Otomatis saat Berjalan Otomatis aktif",
+  "config.lumenautorun.general": "Umum",
+  "config.lumenautorun.persistAutoRun": "Pertahankan Berjalan Otomatis",
+  "config.lumenautorun.persistAutoRun.description": "Pertahankan status Berjalan Otomatis saat mengganti dimensi, server, dan respawn",
+  "config.lumenautorun.showMessage": "Tampilkan pesan",
+  "config.lumenautorun.showMessage.description": "Tampilkan pesan saat mengalihkan Berjalan Otomatis",
+  "key.lumenautorun.toggle": "Alihkan Berjalan Otomatis",
+  "title.lumenautorun.config": "Berjalan Otomatis"
+}

@@ -1,0 +1,19 @@
+{
+  "commands.lumenautorun.disable": "Desactivando Auto-Run",
+  "commands.lumenautorun.enable": "Activando Auto-Run",
+  "config.lumenautorun.alwaysSprint": "Correr siempre",
+  "config.lumenautorun.alwaysSprint.description": "Corré siempre mientras Auto-Run está activo",
+  "config.lumenautorun.autoJump.description": "Activa el salto automático mientras Auto-Run está activo",
+  "config.lumenautorun.doubleTap": "Doble toque para activar",
+  "config.lumenautorun.doubleTap.description": "Tocá la tecla dos veces rápido para empezar Auto-Run. Un solo toque lo frena. Apagado: una pulsación lo alterna.",
+  "config.lumenautorun.doubleTapMs": "Ventana del doble toque",
+  "config.lumenautorun.doubleTapMs.description": "Milisegundos máximos entre los dos toques",
+  "config.lumenautorun.general": "General",
+  "config.lumenautorun.key.description": "Es el mismo atajo que en Controles. Elegí la tecla acá o allá.",
+  "config.lumenautorun.persistAutoRun": "Mantener Auto-Run",
+  "config.lumenautorun.persistAutoRun.description": "Mantiene Auto-Run activo entre dimensiones, servidores y reapariciones",
+  "config.lumenautorun.showMessage": "Mostrar mensaje",
+  "config.lumenautorun.showMessage.description": "Muestra un mensaje al activar o desactivar Auto-Run",
+  "key.lumenautorun.toggle": "Alternar Auto-Run",
+  "title.lumenautorun.config": "Auto-Run"
+}

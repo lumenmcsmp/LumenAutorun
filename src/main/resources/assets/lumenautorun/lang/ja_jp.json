@@ -1,0 +1,14 @@
+{
+  "commands.lumenautorun.disable": "自動走行を無効化しています",
+  "commands.lumenautorun.enable": "自動走行を有効化しています",
+  "config.lumenautorun.alwaysSprint": "常に疾走",
+  "config.lumenautorun.alwaysSprint.description": "自動走行中は常に疾走します",
+  "config.lumenautorun.autoJump.description": "自動走行中に自動ジャンプを有効にします",
+  "config.lumenautorun.general": "一般設定",
+  "config.lumenautorun.persistAutoRun": "自動走行を保持",
+  "config.lumenautorun.persistAutoRun.description": "ディメンション、サーバー、リスポーン後も自動走行の状態を保持します",
+  "config.lumenautorun.showMessage": "メッセージを表示",
+  "config.lumenautorun.showMessage.description": "自動走行を切り替える時にメッセージを表示します",
+  "key.lumenautorun.toggle": "自動走行を切り替え",
+  "title.lumenautorun.config": "自動走行"
+}

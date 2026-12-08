@@ -37,5 +37,5 @@ replay_*.log
 
 *.DS_Store
 
-# LeivurUI jar for compiling (copy it from the LeivurUI build, not committed)
+# LumenUI jar for compiling (copy it from the LumenUI build, not committed)
 /libs/
