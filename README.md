@@ -14,7 +14,7 @@ Hands-free walking and sprinting in Minecraft
 
 ## Installation
 
-Download the jar from the [releases](https://github.com/lumenmcsmp/Autorun/releases) or build it yourself. See <https://docs.fabricmc.net/players/installing-mods> on how to install mods.
+Download the jar from the [releases](https://github.com/lumenmcsmp/LumenAutorun/releases) or build it yourself. See <https://docs.fabricmc.net/players/installing-mods> on how to install mods.
 
 ### Dependencies
 

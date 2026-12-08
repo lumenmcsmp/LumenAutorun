@@ -3,15 +3,15 @@
 	"id": "lumenautorun",
 	"name": "LumenAutorun",
 	"version": "${mod_version}",
-	"description": "Hands-free walking and sprinting. Fork with a LumenUI settings screen and double-tap activation.\n\nReport issues to: https://github.com/lumenmcsmp/Autorun/issues",
+	"description": "Hands-free walking and sprinting. Fork with a LumenUI settings screen and double-tap activation.\n\nReport issues to: https://github.com/lumenmcsmp/LumenAutorun/issues",
 	"environment": "client",
 	"license": "CC0-1.0",
 	"icon": "assets/lumenautorun/icon.png",
 	"authors": ["Emonadeo", "LumenMC"],
 	"contact": {
-		"homepage": "https://github.com/lumenmcsmp/Autorun",
-		"sources": "https://github.com/lumenmcsmp/Autorun",
-		"issues": "https://github.com/lumenmcsmp/Autorun/issues"
+		"homepage": "https://github.com/lumenmcsmp/LumenAutorun",
+		"sources": "https://github.com/lumenmcsmp/LumenAutorun",
+		"issues": "https://github.com/lumenmcsmp/LumenAutorun/issues"
 	},
 	"entrypoints": {
 		"client": ["dev.lumenmc.autorun.LumenAutorunMod"],
