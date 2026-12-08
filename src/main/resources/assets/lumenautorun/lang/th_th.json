@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "รักษาสถานะการวิ่งโดยอัตโนมัติในเมื่อเปลี่ยนมิติ เซิร์ฟเวอร์ และการฟื้นตัว",
   "config.lumenautorun.showMessage": "แสดงข้อความ",
   "config.lumenautorun.showMessage.description": "แสดงข้อความเมื่อสลับการวิ่งโดยอัตโนมัติ",
-  "key.lumenautorun.toggle": "สลับการวิ่งโดยอัตโนมัติ",
+  "key.autorun.toggle": "สลับการวิ่งโดยอัตโนมัติ",
   "title.lumenautorun.config": "วิ่งโดยอัตโนมัติ"
 }

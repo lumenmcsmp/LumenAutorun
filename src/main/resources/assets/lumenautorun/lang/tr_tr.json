@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Otomatik Koşuyu boyutlar, sunucular ve yeniden doğuş genelinde etkin tut",
   "config.lumenautorun.showMessage": "İleti göster",
   "config.lumenautorun.showMessage.description": "Otomatik Koşu değiştirildiğinde ileti göster",
-  "key.lumenautorun.toggle": "Otomatik Koşuyu Aç/Kapat",
+  "key.autorun.toggle": "Otomatik Koşuyu Aç/Kapat",
   "title.lumenautorun.config": "Otomatik Koşu"
 }

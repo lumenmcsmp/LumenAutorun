@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "在切换维度、服务器和重生后保持自动跑步状态",
   "config.lumenautorun.showMessage": "显示消息",
   "config.lumenautorun.showMessage.description": "自动跑步切换时显示消息",
-  "key.lumenautorun.toggle": "切换自动跑步",
+  "key.autorun.toggle": "切换自动跑步",
   "title.lumenautorun.config": "自动跑步"
 }

@@ -14,6 +14,6 @@
   "config.lumenautorun.persistAutoRun.description": "Keep Auto-Run toggled across dimensions, servers, and respawns",
   "config.lumenautorun.showMessage": "Show message",
   "config.lumenautorun.showMessage.description": "Show a message when Auto-Run is toggled",
-  "key.lumenautorun.toggle": "Toggle Auto-Run",
+  "key.autorun.toggle": "Toggle Auto-Run",
   "title.lumenautorun.config": "Auto-Run"
 }

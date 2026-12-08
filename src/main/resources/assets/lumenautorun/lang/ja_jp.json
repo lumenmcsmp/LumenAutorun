@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "ディメンション、サーバー、リスポーン後も自動走行の状態を保持します",
   "config.lumenautorun.showMessage": "メッセージを表示",
   "config.lumenautorun.showMessage.description": "自動走行を切り替える時にメッセージを表示します",
-  "key.lumenautorun.toggle": "自動走行を切り替え",
+  "key.autorun.toggle": "自動走行を切り替え",
   "title.lumenautorun.config": "自動走行"
 }

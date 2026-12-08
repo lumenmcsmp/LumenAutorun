@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Сохранять авто-бег при смене измерений, серверов и возрождений",
   "config.lumenautorun.showMessage": "Показывать сообщение",
   "config.lumenautorun.showMessage.description": "Показывать сообщение при переключении авто-бега",
-  "key.lumenautorun.toggle": "Переключить авто-бег",
+  "key.autorun.toggle": "Переключить авто-бег",
   "title.lumenautorun.config": "Авто-бег"
 }

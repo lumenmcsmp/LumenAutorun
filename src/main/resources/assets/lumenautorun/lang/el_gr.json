@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Κράτησε το Αυτόματο-Τρέξιμο ενεργοποιημένο σε όλες τις διαστάσεις, servers και αναγέννηση",
   "config.lumenautorun.showMessage": "Δείξε μήνυμα",
   "config.lumenautorun.showMessage.description": "Δείξε μήνυμα όταν το Αυτόματο-Τρέξιμο ενεργοποιείται",
-  "key.lumenautorun.toggle": "Εναλλαγή Αυτόματου-Τρέξιματος",
+  "key.autorun.toggle": "Εναλλαγή Αυτόματου-Τρέξιματος",
   "title.lumenautorun.config": "Αυτόματο-Τρέξιμο"
 }

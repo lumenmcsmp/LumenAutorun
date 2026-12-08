@@ -14,6 +14,6 @@
   "config.lumenautorun.persistAutoRun.description": "Mantiene Auto-Run activo entre dimensiones, servidores y reapariciones",
   "config.lumenautorun.showMessage": "Mostrar mensaje",
   "config.lumenautorun.showMessage.description": "Muestra un mensaje al activar o desactivar Auto-Run",
-  "key.lumenautorun.toggle": "Alternar Auto-Run",
+  "key.autorun.toggle": "Alternar Auto-Run",
   "title.lumenautorun.config": "Auto-Run"
 }

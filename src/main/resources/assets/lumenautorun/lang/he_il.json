@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "שמור על הריצה האוטומטית פעילה בממדים, שרתים והתחייה שונים",
   "config.lumenautorun.showMessage": "הצג הודעה",
   "config.lumenautorun.showMessage.description": "הצג הודעה בעת הפעלת הריצה האוטומטית",
-  "key.lumenautorun.toggle": "הפוך ריצה אוטומטית",
+  "key.autorun.toggle": "הפוך ריצה אוטומטית",
   "title.lumenautorun.config": "ריצה אוטומטית"
 }

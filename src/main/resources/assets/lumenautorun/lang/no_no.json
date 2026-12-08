@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Behold Automatisk løping aktivert på tvers av dimensjoner, servere og respawns",
   "config.lumenautorun.showMessage": "Vis melding",
   "config.lumenautorun.showMessage.description": "Vis en melding når Automatisk løping skifter",
-  "key.lumenautorun.toggle": "Slå Automatisk løping av/på",
+  "key.autorun.toggle": "Slå Automatisk løping av/på",
   "title.lumenautorun.config": "Auto-Run"
 }

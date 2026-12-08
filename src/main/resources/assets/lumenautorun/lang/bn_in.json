@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "মাত্রা, সার্ভার এবং পুনরুজ্জীবনের মধ্যে অটো-রান সক্রিয় রাখুন",
   "config.lumenautorun.showMessage": "বার্তা দেখান",
   "config.lumenautorun.showMessage.description": "অটো-রান টগল করার সময় বার্তা দেখান",
-  "key.lumenautorun.toggle": "অটো-রান টগল করুন",
+  "key.autorun.toggle": "অটো-রান টগল করুন",
   "title.lumenautorun.config": "অটো-রান"
 }

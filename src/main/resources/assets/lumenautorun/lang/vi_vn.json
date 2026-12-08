@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Giữ trạng thái Chạy tự động khi chuyển chiều, máy chủ và hồi sinh",
   "config.lumenautorun.showMessage": "Hiển thị tin nhắn",
   "config.lumenautorun.showMessage.description": "Hiển thị tin nhắn khi bật/tắt Chạy tự động",
-  "key.lumenautorun.toggle": "Bật/Tắt Chạy tự động",
+  "key.autorun.toggle": "Bật/Tắt Chạy tự động",
   "title.lumenautorun.config": "Chạy tự động"
 }

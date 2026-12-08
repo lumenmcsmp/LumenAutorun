@@ -24,7 +24,7 @@ public class LumenAutorunModMenu implements ModMenuApi {
 		return ConfigBuilder.create(Component.translatable("title." + LumenAutorunMod.MODID + ".config"))
 				.onSave(() -> LumenAutorunMod.saveConfig(LumenAutorunMod.CFG_FILE))
 				.section(Component.translatable(K + "general").getString())
-				.key(Component.translatable("key." + LumenAutorunMod.MODID + ".toggle"),
+				.key(Component.translatable(LumenAutorunMod.toggleAutoRunKey.getName()),
 						LumenAutorunModMenu::currentKey,
 						LumenAutorunModMenu::bindKey,
 						LumenAutorunMod.toggleAutoRunKey.getDefaultKey(), null)

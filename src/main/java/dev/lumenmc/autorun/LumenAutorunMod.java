@@ -1,7 +1,6 @@
 package dev.lumenmc.autorun;
 
 import java.io.File;
-import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.Properties;
@@ -12,6 +11,7 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientEntityEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
@@ -38,7 +38,7 @@ public class LumenAutorunMod implements ClientModInitializer {
 	public static boolean overrideRight = false;
 	public static boolean overrideSprint = false;
 
-	private static boolean originalAutoJumpSetting = false;
+	private static final AutoJumpMemory autoJumpMemory = new AutoJumpMemory();
 
 	/**
 	 * To avoid immediate deactivation after activation, discard the initial
@@ -55,19 +55,20 @@ public class LumenAutorunMod implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		ConfigMigration.migrateLegacyConfig(CFG_FILE.getParentFile());
-		loadConfig(CFG_FILE);
-		// Re-save so that new properties will appear in old config files
-		saveConfig(CFG_FILE);
+		// Re-save so that new properties will appear in old config files, but never over a file we could not read
+		if (loadConfig(CFG_FILE)) {
+			saveConfig(CFG_FILE);
+		}
 
 		toggleAutoRunKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-				"key.autorun.toggle",
+				"key.autorun.toggle", // kept from upstream so existing bindings in options.txt survive
 				InputConstants.Type.KEYBOARD,
 				InputConstants.UNKNOWN.getValue(), // unbound by default; assigned in Controls
 				KeyMapping.Category.MOVEMENT));
 
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
 			while (toggleAutoRunKey.consumeClick()) {
-				if (client.level == null) {
+				if (client.level == null || client.player == null) {
 					continue;
 				}
 				if (isAutoRunActive()) {
@@ -83,13 +84,18 @@ public class LumenAutorunMod implements ClientModInitializer {
 
 		// Deactivate when pressing the same or opposite auto-running direction
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
+			// A screen (inventory, chat, pause, death...) takes the controls away: never keep walking blind
+			if (isAutoRunActive() && client.gui.screen() != null) {
+				deactivateAutoRun(client);
+				return;
+			}
+
 			if (activating) {
-				if ((overrideForward && !client.options.keyUp.isDown())
-						|| (overrideBackward && !client.options.keyDown.isDown())
-						|| (overrideLeft && !client.options.keyLeft.isDown())
-						|| (overrideRight && !client.options.keyRight.isDown())) {
-					activating = false;
-				}
+				activating = ActivationGuard.stillHeld(
+						overrideForward && client.options.keyUp.isDown(),
+						overrideBackward && client.options.keyDown.isDown(),
+						overrideLeft && client.options.keyLeft.isDown(),
+						overrideRight && client.options.keyRight.isDown());
 				return;
 			}
 
@@ -102,6 +108,12 @@ public class LumenAutorunMod implements ClientModInitializer {
 				deactivateAutoRun(client);
 			}
 		});
+
+		ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> client.execute(() -> {
+			if (!configPersistAutoRun && isAutoRunActive()) {
+				deactivateAutoRun(client);
+			}
+		}));
 
 		ClientEntityEvents.ENTITY_UNLOAD.register((entity, clientWorld) -> {
 			if (!configPersistAutoRun && isAutoRunActive() && entity instanceof LocalPlayer) {
@@ -121,7 +133,7 @@ public class LumenAutorunMod implements ClientModInitializer {
 		}
 
 		if (configAutoJump) {
-			originalAutoJumpSetting = client.options.autoJump().get();
+			autoJumpMemory.engage(client.options.autoJump().get());
 			client.options.autoJump().set(true);
 			client.options.broadcastOptions();
 		}
@@ -151,7 +163,7 @@ public class LumenAutorunMod implements ClientModInitializer {
 	}
 
 	private static void deactivateAutoRun(Minecraft client) {
-		if (configShowMessage) {
+		if (configShowMessage && client.player != null) {
 			client.player.sendOverlayMessage(Component.translatable("commands." + LumenAutorunMod.MODID + ".disable"));
 		}
 
@@ -162,8 +174,10 @@ public class LumenAutorunMod implements ClientModInitializer {
 		overrideSprint = false;
 
 		// Restore Auto-Jump
-		if (configAutoJump) {
-			client.options.autoJump().set(originalAutoJumpSetting);
+		// Decided by what we changed, not by the option, which may have been edited while running
+		Boolean previousAutoJump = autoJumpMemory.release();
+		if (previousAutoJump != null) {
+			client.options.autoJump().set(previousAutoJump);
 			client.options.broadcastOptions();
 		}
 	}
@@ -176,22 +190,22 @@ public class LumenAutorunMod implements ClientModInitializer {
 		}
 	}
 
-	public static void loadConfig(File file) {
-		try {
-			Properties cfg = new Properties();
-			if (!file.exists()) {
-				saveConfig(file);
-			}
-			cfg.load(new FileInputStream(file));
-			configSprint = Boolean.parseBoolean(cfg.getProperty("alwaysSprint", "false"));
-			configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", "false"));
-			configShowMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
-			configAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", "true"));
-			configDoubleTap = Boolean.parseBoolean(cfg.getProperty("doubleTap", "true"));
-			configDoubleTapMs = parseWindow(cfg.getProperty("doubleTapMs"));
-		} catch (IOException e) {
-			e.printStackTrace();
+	/** @return false when the file could not be read; it is then left alone (a .broken copy is kept) */
+	public static boolean loadConfig(File file) {
+		if (!file.exists()) {
+			saveConfig(file);
 		}
+		Properties cfg = ConfigFile.read(file);
+		if (cfg == null) {
+			return false;
+		}
+		configSprint = Boolean.parseBoolean(cfg.getProperty("alwaysSprint", "false"));
+		configPersistAutoRun = Boolean.parseBoolean(cfg.getProperty("persistAutoRun", "false"));
+		configShowMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
+		configAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", "true"));
+		configDoubleTap = Boolean.parseBoolean(cfg.getProperty("doubleTap", "true"));
+		configDoubleTapMs = parseWindow(cfg.getProperty("doubleTapMs"));
+		return true;
 	}
 
 	public static void saveConfig(File file) {

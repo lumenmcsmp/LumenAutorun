@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Mantieni la corsa automatica attivata tra dimensioni, server e reincarnazioni",
   "config.lumenautorun.showMessage": "Mostra messaggio",
   "config.lumenautorun.showMessage.description": "Mostra un messaggio quando la corsa automatica viene attivata/disattivata",
-  "key.lumenautorun.toggle": "Attiva/Disattiva la corsa automatica",
+  "key.autorun.toggle": "Attiva/Disattiva la corsa automatica",
   "title.lumenautorun.config": "Auto-Run"
 }

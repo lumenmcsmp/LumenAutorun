@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Behalte automatisches Laufen zwischen Dimensionen, Servern und Respawns aktiv",
   "config.lumenautorun.showMessage": "Nachricht anzeigen",
   "config.lumenautorun.showMessage.description": "Zeige eine Nachricht beim Umschalten vom automatischen Laufen",
-  "key.lumenautorun.toggle": "Automatisch laufen",
+  "key.autorun.toggle": "Automatisch laufen",
   "title.lumenautorun.config": "Auto-Run"
 }

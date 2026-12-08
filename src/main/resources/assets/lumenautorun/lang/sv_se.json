@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Behåll Automatisk löpning aktivt mellan dimensioner, servrar och respawns",
   "config.lumenautorun.showMessage": "Visa meddelande",
   "config.lumenautorun.showMessage.description": "Visa ett meddelande när Automatisk löpning växlas",
-  "key.lumenautorun.toggle": "Växla Automatisk löpning",
+  "key.autorun.toggle": "Växla Automatisk löpning",
   "title.lumenautorun.config": "Auto-Run"
 }

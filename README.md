@@ -37,7 +37,7 @@ In that case please create a [GitHub Issue](https://github.com/emonadeo/autorun/
 
 ## Usage
 
-Assign the key in Controls (keybinds are unbound by default), then tap it twice quickly to start Auto-Run; one tap stops it. If you hold a direction while it activates, it runs in that direction. Hit the sprint key to sprint while auto-walking.
+Assign the key in Controls (keybinds are unbound by default), then tap it twice quickly to start Auto-Run; one tap stops it. If you hold a direction while it activates, it runs in that direction. Hit the sprint key to sprint while auto-walking. For safety, opening any screen (inventory, chat, pause menu) or disconnecting stops Auto-Run.
 
 Settings (Mod Menu, Auto-Run): the key (same binding as in Controls), double tap on/off (off = one press toggles, like upstream), the tap window in milliseconds (default 300), always sprint, persist, message and auto-jump.
 

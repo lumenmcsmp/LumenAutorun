@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Zachowaj auto-bieg podczas zmiany wymiarów, serwerów i odrodzenia",
   "config.lumenautorun.showMessage": "Pokaż wiadomość",
   "config.lumenautorun.showMessage.description": "Pokaż wiadomość, gdy auto-bieg jest przełączany",
-  "key.lumenautorun.toggle": "Przełącz auto-bieg",
+  "key.autorun.toggle": "Przełącz auto-bieg",
   "title.lumenautorun.config": "Auto-bieg"
 }

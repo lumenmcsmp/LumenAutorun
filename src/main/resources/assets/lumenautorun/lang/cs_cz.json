@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Zachovejte auto-běh při změně dimenzí, serverů a zmrtvýchvstání",
   "config.lumenautorun.showMessage": "Zobrazit zprávu",
   "config.lumenautorun.showMessage.description": "Zobrazit zprávu, když je auto-běh přepnut",
-  "key.lumenautorun.toggle": "Přepnout auto-běh",
+  "key.autorun.toggle": "Přepnout auto-běh",
   "title.lumenautorun.config": "Auto-běh"
 }

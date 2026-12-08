@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "आयामों, सर्वर और पुनः जन्म के बीच ऑटो-रन को सक्रिय रखें",
   "config.lumenautorun.showMessage": "संदेश दिखाएं",
   "config.lumenautorun.showMessage.description": "ऑटो-रन को टॉगल करने पर संदेश दिखाएं",
-  "key.lumenautorun.toggle": "ऑटो-रन को टॉगल करें",
+  "key.autorun.toggle": "ऑटो-रन को टॉगल करें",
   "title.lumenautorun.config": "ऑटो-रन"
 }

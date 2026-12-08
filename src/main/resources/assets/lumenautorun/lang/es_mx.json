@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Mantener la ejecución automática activada entre dimensiones, servidores y reapariciones",
   "config.lumenautorun.showMessage": "Mostrar mensaje",
   "config.lumenautorun.showMessage.description": "Mostrar un mensaje cuando se activa/desactiva la ejecución automática",
-  "key.lumenautorun.toggle": "Cambiar la ejecución automática",
+  "key.autorun.toggle": "Cambiar la ejecución automática",
   "title.lumenautorun.config": "Auto-Run"
 }

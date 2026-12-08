@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "الحفاظ على تبديل التشغيل التلقائي عبر الأبعاد والخوادم وإعادة الظهور",
   "config.lumenautorun.showMessage": "إظهار رسالة",
   "config.lumenautorun.showMessage.description": "إظهار رسالة عند تبديل التشغيل التلقائي",
-  "key.lumenautorun.toggle": "تبديل التشغيل التلقائي",
+  "key.autorun.toggle": "تبديل التشغيل التلقائي",
   "title.lumenautorun.config": "التشغيل التلقائي"
 }

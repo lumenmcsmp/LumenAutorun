@@ -9,6 +9,6 @@
   "config.lumenautorun.persistAutoRun.description": "Manter a corrida automática ativada entre dimensões, servidores e reaparecimentos",
   "config.lumenautorun.showMessage": "Mostrar mensagem",
   "config.lumenautorun.showMessage.description": "Mostrar uma mensagem quando a corrida automática for alternada",
-  "key.lumenautorun.toggle": "Alternar corrida automática",
+  "key.autorun.toggle": "Alternar corrida automática",
   "title.lumenautorun.config": "Auto-Run"
 }
