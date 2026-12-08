@@ -30,9 +30,9 @@ class SafetyTest {
 	}
 
 	@Test
-	void autoRunStopsWhenAScreenOpensOrOnDisconnect() throws Exception {
+	void autoRunStopsPerScreenPolicyOrOnDisconnect() throws Exception {
 		String source = Files.readString(MAIN.resolve("LumenAutorunMod.java"));
-		assertTrue(source.contains("isAutoRunActive() && client.gui.screen() != null"));
+		assertTrue(source.contains("isAutoRunActive() && !ScreenPolicy.keepsRunning("));
 		assertTrue(source.contains("ClientPlayConnectionEvents.DISCONNECT"));
 	}
 

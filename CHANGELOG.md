@@ -1,3 +1,6 @@
+## 2.4.0 (fork)
+- Auto-Run keeps going while the chat or your own inventory is open; any other screen, death and disconnect still stop it
+
 ## 2.3.2 (fork)
 - Auto-Run now stops when any screen opens (inventory, chat, pause, death, another mod's screen) and on disconnect (disconnect: unless "Persist Auto-Run" is on)
 - The key shows its name in Controls again (it appeared as `key.autorun.toggle`); the binding id is unchanged

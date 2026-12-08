@@ -15,6 +15,7 @@ import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Input;
@@ -84,8 +85,11 @@ public class LumenAutorunMod implements ClientModInitializer {
 
 		// Deactivate when pressing the same or opposite auto-running direction
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
-			// A screen (inventory, chat, pause, death...) takes the controls away: never keep walking blind
-			if (isAutoRunActive() && client.gui.screen() != null) {
+			// Chat and the own inventory keep it going: vanilla releases the keys there, but the overrides are applied on
+			// top of the (empty) key state, so the player keeps moving. Anything else, or death, stops it.
+			Screen screen = client.gui.screen();
+			if (isAutoRunActive() && !ScreenPolicy.keepsRunning(screen == null ? null : screen.getClass(),
+					client.player != null && client.player.isDeadOrDying())) {
 				deactivateAutoRun(client);
 				return;
 			}
