@@ -1,3 +1,6 @@
+## 2.4.1 (fork)
+- The double tap window goes up to 5000 ms (it was capped at 600). Needs LumenUI 0.4.0, whose number field no longer cuts what you type
+
 ## 2.4.0 (fork)
 - Auto-Run keeps going while the chat or your own inventory is open; any other screen, death and disconnect still stop it
 

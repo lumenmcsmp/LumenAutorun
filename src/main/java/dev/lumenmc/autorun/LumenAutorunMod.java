@@ -186,14 +186,6 @@ public class LumenAutorunMod implements ClientModInitializer {
 		}
 	}
 
-	private static int parseWindow(String raw) {
-		try {
-			return Math.max(100, Math.min(600, Integer.parseInt(raw.trim())));
-		} catch (RuntimeException e) {
-			return 300;
-		}
-	}
-
 	/** @return false when the file could not be read; it is then left alone (a .broken copy is kept) */
 	public static boolean loadConfig(File file) {
 		if (!file.exists()) {
@@ -208,7 +200,7 @@ public class LumenAutorunMod implements ClientModInitializer {
 		configShowMessage = Boolean.parseBoolean(cfg.getProperty("showMessage", "true"));
 		configAutoJump = Boolean.parseBoolean(cfg.getProperty("autoJump", "true"));
 		configDoubleTap = Boolean.parseBoolean(cfg.getProperty("doubleTap", "true"));
-		configDoubleTapMs = parseWindow(cfg.getProperty("doubleTapMs"));
+		configDoubleTapMs = DoubleTap.parseWindow(cfg.getProperty("doubleTapMs"));
 		return true;
 	}
 

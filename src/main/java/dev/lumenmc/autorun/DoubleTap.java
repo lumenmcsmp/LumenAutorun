@@ -5,6 +5,18 @@ package dev.lumenmc.autorun;
  * Feed it every press with a timestamp in milliseconds.
  */
 public final class DoubleTap {
+	static final int MIN_MS = 100;
+	static final int MAX_MS = 5000;
+
+	/** The saved window, kept inside the allowed range; 300 when unreadable. */
+	static int parseWindow(String raw) {
+		try {
+			return Math.max(MIN_MS, Math.min(MAX_MS, Integer.parseInt(raw.trim())));
+		} catch (RuntimeException e) {
+			return 300;
+		}
+	}
+
 
 	private long lastPress = Long.MIN_VALUE;
 

@@ -33,7 +33,7 @@ public class LumenAutorunModMenu implements ModMenuApi {
 						v -> LumenAutorunMod.configDoubleTap = v, true)
 				.tooltip(Component.translatable(K + "doubleTap.description"))
 				.integer(Component.translatable(K + "doubleTapMs"), () -> LumenAutorunMod.configDoubleTapMs,
-						v -> LumenAutorunMod.configDoubleTapMs = v, 300, 100, 600)
+						v -> LumenAutorunMod.configDoubleTapMs = v, 300, DoubleTap.MIN_MS, DoubleTap.MAX_MS)
 				.tooltip(Component.translatable(K + "doubleTapMs.description"))
 				.toggle(Component.translatable(K + "alwaysSprint"), () -> LumenAutorunMod.configSprint,
 						v -> LumenAutorunMod.configSprint = v, false)

@@ -20,7 +20,7 @@
 	"mixins": ["lumenautorun.mixins.json"],
 	"depends": {
 		"fabric-api": "*",
-		"lumenui": ">=0.3.0",
+		"lumenui": ">=0.4.0",
 		"fabricloader": ">=0.18.4",
 		"minecraft": ">=26.3"
 	},
