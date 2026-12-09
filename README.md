@@ -19,7 +19,7 @@ Download the jar from the [releases](https://github.com/lumenmcsmp/LumenAutorun/
 ### Dependencies
 
 - [Fabric API](https://modrinth.com/mod/fabric-api) is **required**
-- [LumenUI](https://github.com/lumenmcsmp/LumenUI) 0.3.0 or newer is **required** (settings screen)
+- [LumenUI](https://github.com/lumenmcsmp/LumenUI) 0.4.0 or newer is **required** (settings screen)
 - [Mod Menu](https://modrinth.com/mod/modmenu) is **optional**: it adds the settings button
 
 To build from source, put `lumenui-<version>+26.3.jar` (built from the LumenUI repo) in `libs/`.
